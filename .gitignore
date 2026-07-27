@@ -1,0 +1,21 @@
+# Exclude Pitch Deck and Recordings per project requirements
+Pitch_Deck/
+recordings/
+*.pptx
+
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+*.log
+
+# OS & IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.gemini/
